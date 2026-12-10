@@ -11,6 +11,10 @@ class KittensController < ApplicationController
     end
   end
 
+  def new
+    @kitten = Kitten.new
+  end
+
   def create
   end
 
