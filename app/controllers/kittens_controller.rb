@@ -34,6 +34,12 @@ class KittensController < ApplicationController
   end
 
   def update
+    @kitten = Kitten.find_by( id: params[:id] )
+    if @kitten.update(kitten_params)
+      redirect_to @kitten, notice: "kitten updated successfully"
+    else
+      render :edit, status: :uprocessable_entity
+    end
   end
 
   def destroy
