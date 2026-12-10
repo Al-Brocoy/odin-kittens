@@ -1,5 +1,9 @@
 <h1>List of Kittens</h1>
 
+<% if flash[:alert] %>
+  <p class="alert"><%= flash[:alert] %></p>
+<% end %>
+
 <% if @kittens.nil? || @kittens.empty?  %>
   <p>No kittens yet</p>
 <% end %>
