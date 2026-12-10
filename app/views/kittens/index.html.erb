@@ -1,0 +1,12 @@
+<h1>List of Kittens</h1>
+
+<% if @kittens.nil? || @kittens.empty?  %>
+  <p>No kittens yet</p>
+<% end %>
+
+
+<ul>
+  <% @kittens.each do |kitten| %>
+    <li><%= kitten.name %></li>
+  <% end %>
+</ul>
