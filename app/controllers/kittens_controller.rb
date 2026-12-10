@@ -23,12 +23,25 @@ class KittensController < ApplicationController
     end
   end 
 
-  def create
+  def create  
+    @kitten = Kitten.new(kitten_params)
+
+    if(@kitten.save)
+      redirect_to @kitten
+    else
+      render :new, status: :unprocessable_entity
+    end  
   end
 
   def update
   end
 
   def destroy
+  end
+
+  private
+
+  def kitten_params
+    params.expect(kitten: [:name, :age, :softness, :cuteness])
   end
 end
