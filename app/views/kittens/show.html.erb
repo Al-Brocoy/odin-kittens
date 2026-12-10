@@ -1,2 +1,5 @@
 <h1>Show page for each kittens</h1>
+<% if flash[:notice] %>
+<p class="notice"><%= flash[:notice] %></p> 
+<% end %>
 <h3>This is <%= @kitten.name %>'s page</h3>
