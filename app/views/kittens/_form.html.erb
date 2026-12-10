@@ -1,0 +1,20 @@
+<%= form_with model: @kitten do |form| %>
+  
+  <div>
+    <%= form.label :name, "Kitten Name" %>
+    <%= form.text_field :name %>
+  </div>
+  <div>
+    <%= form.label :age, "Kitten Age" %>
+    <%= form.number_field :age %>
+  </div>
+  <div>
+    <%= form.label :cuteness, "Kitten Cuteness" %>
+    <%= form.number_field :cuteness %>
+  </div>
+  <div>
+    <%= form.label :softness, "Kitten Softness" %>
+    <%= form.number_field :softness %>
+  </div>
+  <%= form.submit %>
+<% end %>
