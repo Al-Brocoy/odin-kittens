@@ -1,24 +1,7 @@
-# README
+# Odin Kittens API
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A Ruby on Rails application that manages kitten records through a web interface and exposes a RESTful API that returns kitten data in JSON format.
 
-Things you may want to cover:
+This project is part of The Odin Project – Ruby on Rails Curriculum.
 
-* Ruby version
 
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
