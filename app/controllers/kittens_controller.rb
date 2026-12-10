@@ -4,6 +4,11 @@ class KittensController < ApplicationController
   end
 
   def show
+    @kitten = Kitten.find_by(id: params[:id])
+
+    unless @kitten
+      redirect_to kittens_path, alert: "Kitten not found"
+    end
   end
 
   def create
