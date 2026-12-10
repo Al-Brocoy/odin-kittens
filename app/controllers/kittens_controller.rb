@@ -43,6 +43,10 @@ class KittensController < ApplicationController
   end
 
   def destroy
+    @kitten = Kitten.find(params[:id])
+    @kitten.destroy
+
+    redirect_to kittens_path, notice: "kitten with name #{@kitten.name} deleted successfully"
   end
 
   private

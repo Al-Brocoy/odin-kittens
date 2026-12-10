@@ -3,6 +3,9 @@
 <% if flash[:alert] %>
   <p class="alert"><%= flash[:alert] %></p>
 <% end %>
+<% if flash[:notice] %>
+  <p class="notice"><%= flash[:notice] %></p>
+<% end %>
 
 <% if @kittens.nil? || @kittens.empty?  %>
   <p>No kittens yet</p>
@@ -11,7 +14,7 @@
 
 <ul>
   <% @kittens.each do |kitten| %>
-    <li><%= link_to kitten.name , kitten %></li>
+    <li><%= link_to kitten.name , kitten %> <%= button_to "Delete kitten", kitten_path(kitten), method: :delete %></li>
   <% end %>
 </ul>
 

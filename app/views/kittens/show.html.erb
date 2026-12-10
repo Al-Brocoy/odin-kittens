@@ -4,4 +4,5 @@
 <% end %>
 <h3>This is <%= @kitten.name %>'s page</h3>
 <%= link_to "Edit kitten", edit_kitten_path(@kitten) %>
+<%= button_to "Delete kitten", kitten_path(@kitten), method: :delete %>
 <%= link_to "Home", kittens_path %>
