@@ -1,6 +1,11 @@
 class KittensController < ApplicationController
   def index
     @kittens = Kitten.all
+
+    respond_to do |format|
+      format.html
+      format.json { render :json => @kittens}
+    end
   end
 
   def show
@@ -8,6 +13,11 @@ class KittensController < ApplicationController
 
     unless @kitten
       redirect_to kittens_path, alert: "Kitten not found"
+    end
+
+    respond_to do |format|
+      format.html
+      format.json { render :json => @kitten}
     end
   end
 
